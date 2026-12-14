@@ -54,6 +54,29 @@
 1. أغلق اللعبة، وشغّل `GraveyardKeeper2Arabic.exe` واضغط **أزل التعريب**.
 2. الإزالة تحذف ملفات الحزمة، وتعيد أي ملف كان موجودًا قبل التثبيت.
 
+## لقطات من اللعبة
+
+الصور من داخل اللعبة بعد التعريب. اضغط على أي صورة لعرضها بالحجم الكامل.
+
+<table>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/01-main-menu.webp"><img src="docs/screenshots/01-main-menu.webp" width="420"></a><br><sub>القائمة الرئيسية</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/02-technology-lock.webp"><img src="docs/screenshots/02-technology-lock.webp" width="420"></a><br><sub>شجرة التكنولوجيا ونافذة القفل</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/03-technology-tree.webp"><img src="docs/screenshots/03-technology-tree.webp" width="420"></a><br><sub>شجرة التكنولوجيا وأسماء التقنيات</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/04-village-hint.webp"><img src="docs/screenshots/04-village-hint.webp" width="420"></a><br><sub>تلميح داخل القرية</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/05-tavern-dialogue.webp"><img src="docs/screenshots/05-tavern-dialogue.webp" width="420"></a><br><sub>حوار في حانة القرية</sub></td>
+<td align="center" width="50%"><a href="docs/screenshots/06-build-menu.webp"><img src="docs/screenshots/06-build-menu.webp" width="420"></a><br><sub>قائمة البناء ومتطلباته</sub></td>
+</tr>
+<tr>
+<td align="center" width="50%"><a href="docs/screenshots/07-room-dialogue.webp"><img src="docs/screenshots/07-room-dialogue.webp" width="420"></a><br><sub>حوار داخل الغرفة</sub></td>
+<td align="center" width="50%"><sub>Graveyard Keeper 2 على Steam — رقم 4358690</sub></td>
+</tr>
+</table>
+
 ## تحذير برامج الحماية
 
 البرنامج لا يتصل بالإنترنت ولا يعدّل شيئًا في النظام. بعض برامج الحماية تنبّه على أي ملف صغير غير موقّع رقميًا؛ قارن البصمة في `SHA256SUMS.txt`، ولا تعطّل الحماية.
